@@ -4,7 +4,11 @@
 
 # Hardware
 
+[[ Hardware Introduction ]]
+
 # Software
+
+[[ Software Introduction ]]
 
 # Firmware
 
