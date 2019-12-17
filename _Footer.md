@@ -5,7 +5,7 @@
 
 ### License
 
-This project is licensed under the Creative Commons Attribution Share Alike 4.0 International - see the [LICENSE.md](LICENSE.md) file for details
+This project is licensed under the Creative Commons Attribution Share Alike 4.0 International - see the [LICENSE.md](https://github.com/retro-esp32/RetroESP32/blob/master/LICENSE.md) file for details
 
 ### Acknowledgments
 
