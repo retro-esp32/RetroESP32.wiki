@@ -70,6 +70,7 @@ See PCB for wire colors to match battery connector
 ![Tabs](Assets/IMG_2181.jpg)
 
 Place stickers
+
 ![Tabs](Assets/IMG_2182.jpg)
 ![Tabs](Assets/IMG_2183.jpg)
 
