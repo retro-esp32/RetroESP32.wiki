@@ -44,6 +44,7 @@ Depth really depends on you. 2-3mm recommended.
 > LiPo
 
 We use a 2000mAh 555060.
+
 If you get one with JST connector assembled, make sure polarity is correct!
 
 ![Tabs](Assets/IMG_2159.jpg)
@@ -66,6 +67,7 @@ Remove inner bottom ridge scoring with utility blade, then peel away using plier
 ![Tabs](Assets/IMG_2180.jpg)
 
 **CONFIRM BATTERY POLARITY**
+
 See PCB for wire colors to match battery connector
 ![Tabs](Assets/IMG_2181.jpg)
 
