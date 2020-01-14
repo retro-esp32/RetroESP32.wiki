@@ -6,6 +6,10 @@
 
 [[ Hardware Introduction ]]
 
+# Game Boy Pocket Shell
+
+[[ Shell Modifications ]]
+
 # Software
 
 [[ Software Introduction ]]
