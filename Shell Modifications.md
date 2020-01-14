@@ -65,10 +65,13 @@ Remove inner bottom ridge scoring with utility blade, then peel away using plier
 ![Tabs](Assets/IMG_2179.jpg)
 ![Tabs](Assets/IMG_2180.jpg)
 
-** CONFIRM BATTERY POLARITY **
+**CONFIRM BATTERY POLARITY**
 See PCB for wire colors to match battery connector
 ![Tabs](Assets/IMG_2181.jpg)
 
 Place stickers
-![Tabs](Assets/IMG_2178.jpg)
-![Tabs](Assets/IMG_2179.jpg)
+![Tabs](Assets/IMG_2182.jpg)
+![Tabs](Assets/IMG_2183.jpg)
+
+## Turn It On
+![Tabs](Assets/IMG_2184.jpg)
