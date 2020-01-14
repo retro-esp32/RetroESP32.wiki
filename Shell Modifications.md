@@ -78,3 +78,6 @@ Place stickers
 
 ## Turn It On
 ![Tabs](Assets/IMG_2184.jpg)
+
+# [Firmware](https://github.com/retro-esp32/RetroESP32/wiki/Firmware-Installation)
+> Read more [here](https://github.com/retro-esp32/RetroESP32/wiki/Firmware-Installation)
