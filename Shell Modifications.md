@@ -30,7 +30,7 @@ Place Retro ESP32 board into front shell with SD Card in
 ![Tabs](Assets/IMG_2166.jpg)
 
 Mark with fine tip marker or pen SD Card location
-![Tabs](Assets/IMG_2167.jpg)
+![Tabs](Assets/IMG_2168.jpg)
 ![Tabs](Assets/IMG_2169.jpg)
 
 Use square file to create channel
