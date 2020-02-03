@@ -2,6 +2,13 @@
 
 # General
 
+
+# First Run
+
+[[ First Run Power Up ]]
+
+[[ First Run Firmware Update ]]
+
 # Hardware
 
 [[ Hardware Introduction ]]
