@@ -13,9 +13,13 @@
 
 [[ Hardware Introduction ]]
 
+[[ Hardware Layout ]]
+
 # Game Boy Pocket Shell
 
 [[ Shell Modifications ]]
+
+[[ Shell Speaker Install ]]
 
 # Software
 
