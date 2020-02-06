@@ -2,7 +2,7 @@
 > How to install Retro ESP32
 
 Your Retro ESP32 PCB will come pre installed with the custome Odroid Go Firmware
-![Tabs](Assets/IMG_2184.jpg)
+![Tabs](Assets/General/IMG_2184.jpg)
 
 # Installation
 > Copy, Mount, Flash
@@ -16,6 +16,6 @@ We kept installation of Retro ESP32 super simple.
 6. Select **Retro ESP32** from the firmware list
 7. Sit back and relax while your Odroid Go flashes the new firmware
 
-![Tabs](Assets/IMG_2185.jpg)
-![Tabs](Assets/IMG_2186.jpg)
+![Tabs](Assets/General/IMG_2185.jpg)
+![Tabs](Assets/General/IMG_2186.jpg)
 
