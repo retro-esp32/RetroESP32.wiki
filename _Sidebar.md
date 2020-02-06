@@ -22,6 +22,8 @@
 
 [[ Shell Speaker Install ]]
 
+[[ Shell Wheel Sizing ]]
+
 # Software
 
 [[ Software Introduction ]]
