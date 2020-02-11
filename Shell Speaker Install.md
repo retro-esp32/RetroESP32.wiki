@@ -1,4 +1,3 @@
-# Shell Speaker Install
 > Seat and Install Speaker
 
 ### Speaker Overview

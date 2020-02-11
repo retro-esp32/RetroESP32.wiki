@@ -1,4 +1,3 @@
-# SD Card
 > Folder Structure
 
 Download the [SD card](https://github.com/retro-esp32/RetroESP32/raw/Software/SD%20Card/SDCARD.zip) Skeleton

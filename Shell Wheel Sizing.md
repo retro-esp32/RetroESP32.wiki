@@ -1,4 +1,3 @@
-# Shell Modifications
 > Shell Wheel Sizing
 
 ## Recommended Tools

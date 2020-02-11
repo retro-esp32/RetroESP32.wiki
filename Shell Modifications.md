@@ -1,4 +1,3 @@
-# Shell Modifications
 > Simple Shell Modifications
 
 ## Recommended Tools

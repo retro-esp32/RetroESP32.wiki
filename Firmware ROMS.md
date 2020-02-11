@@ -1,4 +1,3 @@
-# ROMS
 > Extensions
 
 Below is a list of acceptable extensions used for the Retro ESP32

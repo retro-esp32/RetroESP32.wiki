@@ -1,4 +1,3 @@
-# Installation
 > Copy, Mount, Flash
 
 We kept installation of Retro ESP32 super simple.

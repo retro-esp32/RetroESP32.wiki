@@ -1,4 +1,3 @@
-# Hardware
 > Game Boy Pocket Footprint
 
 ## In Production

@@ -1,4 +1,3 @@
-# Hardware
 > Layout
 
 ## Get to know your board

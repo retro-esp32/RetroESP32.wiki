@@ -1,4 +1,3 @@
-# Romart Usage
 > Folder Structure
 
 ## Options

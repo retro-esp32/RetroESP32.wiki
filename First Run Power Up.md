@@ -1,4 +1,3 @@
-# First Run
 > Power Up
 
 Well, first things first.
