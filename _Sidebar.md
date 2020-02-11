@@ -40,4 +40,8 @@
 
 [Latest Release](https://github.com/retro-esp32/RetroESP32/releases)
 
+# Rom Art Option
+
+[[ Romart Usage ]]
+
 
