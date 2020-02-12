@@ -20,7 +20,7 @@ romart # <-- the folder you just added
 | ----- | ----- |
 | ![Setting Toggle](Assets/Romart/IMG_2333.jpeg) | Navigate to Settings, toggle Cover Art using Left/Right or A|
 | ![Selection](Assets/Romart/IMG_2335.jpeg) | Game Selection |
-| ![Cover Art](Assets/Romart/IMG_2336.jpeg) | Cover Art **Off** |
+| ![Cover Art](Assets/Romart/IMG_2336.jpeg) | Cover Art **OFF** |
 | ![Setting Toggle](Assets/Romart/IMG_2334.jpeg) | Navigate to Settings, toggle Cover Art using Left/Right or A|
 | ![Selection](Assets/Romart/IMG_2335.jpeg) | Game Selection |
-| ![Cover Art](Assets/Romart/IMG_2337.jpeg) | Cover Art **Off** |
+| ![Cover Art](Assets/Romart/IMG_2337.jpeg) | Cover Art **ON** |
