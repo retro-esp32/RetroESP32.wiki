@@ -20,6 +20,8 @@
 
 [[ Shell Modifications ]]
 
+[[ Shell Battery Options ]]
+
 [[ Shell Speaker Install ]]
 
 [[ Shell Wheel Sizing ]]
