@@ -6,9 +6,9 @@
 
 * Utility Blade
 * Square Bastard File
-* Game Boy Pocket Shell 
+* Game Boy Pocket Shell
 
-## Back Half Shell 
+## Back Half Shell
 > Some shells are made differently
 
 Based on the quality of shell, aftermarket, or AliExpress shop, some shells have a slight variance for the trim pot thumbwheels (both Volume and Brightness).

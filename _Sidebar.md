@@ -6,39 +6,41 @@
 
 # First Run
 
-[[ First Run Power Up ]]
+[[ Power Up ]]
 
-[[ First Run Firmware Update ]]
+[[ Firmware Update ]]
 
 # Hardware
 
-[[ Hardware Introduction ]]
+[[ Hardware ]]
 
-[[ Hardware Layout ]]
+[[ Layout ]]
 
 # Game Boy Pocket Shell
 
-[[ Shell Modifications ]]
+[[ Modifications ]]
 
-[[ Shell Battery Options ]]
+[[ Battery Options ]]
 
-[[ Shell Speaker Install ]]
+[[ Speaker ]]
 
-[[ Shell Wheel Sizing ]]
+[[ Thumbwheels ]]
+
+[[ LED ]]
 
 # Software
 
-[[ Software Introduction ]]
+[[ Software ]]
 
 # Firmware
 
-[[ Firmware Preperation ]]
+[[ Preperation ]]
 
-[[ Firmware SD Card ]]
+[[ SD Card ]]
 
-[[ Firmware Installation ]]
+[[ Installation ]]
 
-[[ Firmware ROMS ]]
+[[ ROMS ]]
 
 [Latest Release](https://github.com/retro-esp32/RetroESP32/releases)
 

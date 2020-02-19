@@ -1,4 +1,4 @@
-> Simple Shell Modifications
+> General Battery Options
 
 ## Battery
 > LiPo
