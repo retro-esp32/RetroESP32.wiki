@@ -16,7 +16,7 @@
 
 [[ Layout ]]
 
-[[ Pins Map ]]
+[[ Pin Map ]]
 
 # Game Boy Pocket Shell
 
