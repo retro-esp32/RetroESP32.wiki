@@ -1,5 +1,7 @@
 > Metal Plate
 
+*If you find the vilume wheel tight, follow this guide*
+
 ## Recommended Tools
 
 ![Tools](Assets/General/IMG_2155.jpg)
