@@ -28,6 +28,8 @@
 
 [[ Thumbwheels ]]
 
+[[ Cartridge Shield ]]
+
 [[ LED ]]
 
 # Software
