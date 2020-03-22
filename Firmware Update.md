@@ -27,9 +27,15 @@ Your SD Card root directory will be as the list below
   - spectrum
 ```
 
-Place the [latest release](https://github.com/retro-esp32/RetroESP32/blob/Software/Firmware/Releases/retro-esp/Retro%20ESP32.fw) into the ```odroid/firmware``` folder
+## Downloads
+| Odroid Go | Retro ESP32 |
+| ----------------------------- | ----------------------------- |
+| 2.4" Display | 2.6" Display |
+|<img src="https://raw.githubusercontent.com/wiki/retro-esp32/RetroESP32/Assets/Preview/IMG_2276.gif" alt="Retro ESP32 Odroid Go" width="280">|<img src="https://raw.githubusercontent.com/wiki/retro-esp32/RetroESP32/Assets/Preview/IMG_2275.gif" alt="Retro ESP32 MGB-001" width="280"> |
+| [odroid-go.zip]((https://github.com/retro-esp32/RetroESP32/blob/Software/Firmware/Releases/odroid-go/Retro%20ESP32.fw) | [retro-esp.zip]((https://github.com/retro-esp32/RetroESP32/blob/Software/Firmware/Releases/retro-esp/Retro%20ESP32.fw)| 
 
-*note:* The above firware file is specific to the Retro ESP32 PCB, if you are using a standard Odroid Go, please use [this file](https://github.com/retro-esp32/RetroESP32/blob/Software/Firmware/Releases/odroid-go/Retro%20ESP32.fw)
+Place the above downloaded firmware file into the ```odroid/firmware``` folder
+
 
 ## Process
 
