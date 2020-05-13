@@ -4,7 +4,7 @@
 
 | Top Layout | Bottom Layout |
 | ------------------ | ---------------- |
-| ![Retro ESP32 Top](https://github.com/retro-esp32/RetroESP32/raw/Hardware/Assets/black-top.png) | ![Retro ESP32 Bottom](https://github.com/retro-esp32/RetroESP32/raw/Hardware/Assets/black-bottom.png) |
+| ![Retro ESP32 Top](Assets/General/black-top.png) | ![Retro ESP32 Bottom](Assets/General/black-bottom.png) |
 
 ### Availability
 > First Batch
