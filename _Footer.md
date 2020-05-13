@@ -1,3 +1,10 @@
+## Support
+> Although we do this for 💕 of 🕹️<br/>
+> **We Also Like Coffee!** <br/>
+> *Please Consider Supporting* <br/>
+
+
+
 Did you know, you can support us in a few way? We offer multiple sposorship tiers, with different rewards!
 
 Take a *look*. 
