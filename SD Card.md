@@ -1,6 +1,6 @@
 > Folder Structure
 
-Download the [SD card](https://github.com/retro-esp32/RetroESP32/raw/Software/SD%20Card/SDCARD.zip) Skeleton
+Download the [SD card](https://github.com/retro-esp32/RetroESP32/raw/master/SD%20Card/SDCARD.zip) Skeleton
 
 Place the Unzipped folders (Odroid and Roms) into the root of the SD Card
 
